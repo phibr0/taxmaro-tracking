@@ -4,6 +4,8 @@
 
 Unofficial Raycast Extension providing Shortcuts for time tracking on Taxmaro.
 
+<br/>
+
 ---
 
 1. Create a Taxmaro API token in your personal settings and enter during setup.
